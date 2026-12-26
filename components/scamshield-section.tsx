@@ -23,7 +23,7 @@ export function ScamShieldSection() {
         <div className="max-w-6xl mx-auto">
           <div data-reveal className="text-center mb-12 md:mb-16">
             <p className="text-sm font-bold uppercase tracking-widest text-[#1FB57E] mb-3">
-              Generative AI · Fall 2026 · Team 05 final project
+              Final project · Generative AI · Team 05
             </p>
             <h2 className="text-4xl md:text-[52px] md:leading-[60px] font-bold mb-4 tracking-tight">
               <span className="text-[#E8384F]">Scam</span>Shield<span className="text-[#1A9FD6]">-GenAI</span>

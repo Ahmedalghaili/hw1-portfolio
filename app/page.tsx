@@ -7,6 +7,7 @@ import { ServicesSection } from "@/components/services-section"
 import { SkillsSection } from "@/components/skills-section"
 import { PortfolioSection } from "@/components/portfolio-section"
 import { ScamShieldSection } from "@/components/scamshield-section"
+import { CourseworkSection } from "@/components/coursework-section"
 import { ExperienceSection } from "@/components/experience-section"
 import { ResearchSection } from "@/components/research-section"
 import { ContactSection } from "@/components/contact-section"
@@ -22,6 +23,7 @@ export default function Home() {
         <EducationSection />
         <ServicesSection />
         <SkillsSection />
+        <CourseworkSection />
         <ScamShieldSection />
         <PortfolioSection />
         <ExperienceSection />

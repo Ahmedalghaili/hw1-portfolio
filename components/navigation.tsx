@@ -9,7 +9,7 @@ const links = [
   { id: "about", label: "About" },
   { id: "education", label: "Education" },
   { id: "services", label: "Services" },
-  { id: "scamshield", label: "ScamShield" },
+  { id: "coursework", label: "Coursework" },
   { id: "portfolio", label: "Projects" },
   { id: "experience", label: "Experience" },
   { id: "research", label: "Research" },
