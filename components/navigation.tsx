@@ -6,10 +6,10 @@ import { studentInfo } from "@/lib/student-info"
 
 const links = [
   { id: "home", label: "Home" },
+  { id: "coursework", label: "Coursework" },
   { id: "about", label: "About" },
   { id: "education", label: "Education" },
   { id: "services", label: "Services" },
-  { id: "coursework", label: "Coursework" },
   { id: "portfolio", label: "Projects" },
   { id: "experience", label: "Experience" },
   { id: "research", label: "Research" },

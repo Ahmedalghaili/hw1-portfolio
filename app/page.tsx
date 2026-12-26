@@ -19,12 +19,12 @@ export default function Home() {
       <main className="min-h-screen bg-[#FFFFFF]">
         <HeroSection />
         <LogoMarquee />
+        <CourseworkSection />
+        <ScamShieldSection />
         <AboutSection />
         <EducationSection />
         <ServicesSection />
         <SkillsSection />
-        <CourseworkSection />
-        <ScamShieldSection />
         <PortfolioSection />
         <ExperienceSection />
         <ResearchSection />
